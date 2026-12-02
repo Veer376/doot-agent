@@ -10,7 +10,7 @@
 | Approval/resume verification | `doot-agent-web/public/showcase/approval-resume.mp4` | [approval-resume.mp4](assets/demos/approval-resume.mp4) |
 | Icon, architecture sketch, Gemini experiment images | `doot-agent-lab/assets` | [assets](assets) |
 | Architecture narrative | `doot-agent-lab/architecture.md` at `113bf20cf8a687d173c2f960e0d0b4cc0e1ed16c` | [Original notes](history/lab-architecture.md) |
-| Website preview | Public `https://www.dootagent.com`, captured 29 October 2026 | [Preview](assets/website-preview.png) |
+| Website preview | Public `https://www.dootagent.com`, captured 2 December 2026 | [Preview](assets/website-preview.png) |
 
 The original video attachments remain embedded for GitHub playback; byte-for-byte recording copies live here as a fallback. Frame images are stills extracted from those recordings. The original browser recordings include real signed-in sessions and were retained with the author's permission. The approval/resume clip is a separate live-model run using synthetic support data, with a pause between captures omitted.
 
