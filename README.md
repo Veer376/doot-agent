@@ -122,7 +122,7 @@ The worker runs in the API process. Checkpoints persist independently, while eve
 
 [![Open the Doot website](docs/assets/website-preview.png)](https://www.dootagent.com)
 
-The website is the deployed web interface; the local quickstart is the reproducible evaluation path. The preview above links to the site.
+The website showcases the demo recordings, how a run moves through the runtime, and the quickstart. It does not host a live agent; the [local quickstart](#run-it-locally) runs the full stack on your machine. The preview above links to the site.
 
 | Location | Purpose |
 | --- | --- |
